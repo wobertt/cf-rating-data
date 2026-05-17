@@ -1,0 +1,1 @@
+files i used to obtain the data in cf_ratings.db. no need to look unless you want to get more data.
